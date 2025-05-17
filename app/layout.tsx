@@ -1,11 +1,11 @@
-import type React from "react"
 import { Inter } from "next/font/google"
+import type React from "react"
 import "./globals.css"
 
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata = {
-  title: "Abdullah Abo-sido",
+  title: "Abdullah Abo-Sido",
   description: "A showcase of my mobile development projects and skills",
 }
 

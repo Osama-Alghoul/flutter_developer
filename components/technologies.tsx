@@ -1,53 +1,32 @@
-import Image from "next/image"
 import { Badge } from "@/components/ui/badge"
+import Image from "next/image"
 
 // Technology data organized by categories
 const technologies = [
   {
-    category: "Programming Languages",
+    category: "Programming Languages & Frameworks",
     items: [
-      { name: "Dart", logo: "/placeholder.svg?height=80&width=80", experience: "4 years" },
-      { name: "JavaScript", logo: "/placeholder.svg?height=80&width=80", experience: "2 years" },
-      { name: "Java", logo: "/placeholder.svg?height=80&width=80", experience: "2 year" },
-      { name: "PHP", logo: "/placeholder.svg?height=80&width=80", experience: "1 year" },
+      { name: "Flutter", logo: "/images/tech/flutter.png?height=80&width=80", experience: "4 years" },
+      { name: "Dart", logo: "/images/tech/dart.png?height=80&width=80", experience: "4 years" },
+      { name: "Node.js", logo: "/images/tech/node-js.png?height=80&width=80", experience: "1 years" },
+      { name: "PHP", logo: "/images/tech/php.png?height=80&width=80", experience: "1 year" },
     ],
   },
   {
-    category: "Frameworks & Libraries",
+    category: "Libraries & Tools",
     items: [
-      { name: "Flutter", logo: "/placeholder.svg?height=80&width=80", experience: "5 years" },
-      { name: "Firebase", logo: "/placeholder.svg?height=80&width=80", experience: "4 years" },
-      { name: "RESTful APIs", logo: "/placeholder.svg?height=80&width=80", experience: "5 years" },
-    ],
-  },
-  {
-    category: "State Management",
-    items: [
-      { name: "BLoC", logo: "/placeholder.svg?height=80&width=80", experience: "4 years" },
-      { name: "Cubit", logo: "/placeholder.svg?height=80&width=80", experience: "3 years" },
-      { name: "GetX", logo: "/placeholder.svg?height=80&width=80", experience: "2 years" },
-      { name: "Provider", logo: "/placeholder.svg?height=80&width=80", experience: "3 years" },
-      { name: "Redux", logo: "/placeholder.svg?height=80&width=80", experience: "2 years" },
-    ],
-  },
-  {
-    category: "Tools & Platforms",
-    items: [
-      { name: "Git", logo: "/placeholder.svg?height=80&width=80", experience: "5 years" },
-      { name: "Android Studio", logo: "/placeholder.svg?height=80&width=80", experience: "5 years" },
-      { name: "VS Code", logo: "/placeholder.svg?height=80&width=80", experience: "5 years" },
-      { name: "Xcode", logo: "/placeholder.svg?height=80&width=80", experience: "3 years" },
-      { name: "Figma", logo: "/placeholder.svg?height=80&width=80", experience: "3 years" },
-      { name: "Postman", logo: "/placeholder.svg?height=80&width=80", experience: "4 years" },
-    ],
-  },
-  {
-    category: "Databases & Storage",
-    items: [
-      { name: "SQLite", logo: "/placeholder.svg?height=80&width=80", experience: "4 years" },
-      { name: "Hive", logo: "/placeholder.svg?height=80&width=80", experience: "3 years" },
-      { name: "SharedPreferences", logo: "/placeholder.svg?height=80&width=80", experience: "5 years" },
-      { name: "Firestore", logo: "/placeholder.svg?height=80&width=80", experience: "4 years" },
+      { name: "Firebase", logo: "/images/tech/firebase.png?height=80&width=80", experience: "3 years" },
+      { name: "RESTful APIs", logo: "images/tech/rest-api.png?height=80&width=80", experience: "4 years" },
+      { name: "BLoC", logo: "/images/tech/bloc.png?height=80&width=80", experience: "2 years" },
+      { name: "GetX", logo: "/images/tech/getx.png?height=80&width=80", experience: "2 years" },
+      { name: "Git", logo: "/images/tech/git.png?height=80&width=80", experience: "4 years" },
+      { name: "Android Studio", logo: "/images/tech/android-studio.png?height=80&width=80", experience: "4 years" },
+      { name: "VS Code", logo: "/images/tech/visual-studio.png?height=80&width=80", experience: "5 years" },
+      { name: "Xcode", logo: "/images/tech/xcode.png?height=80&width=80", experience: "1 years" },
+      { name: "Figma", logo: "/images/tech/figma.png?height=80&width=80", experience: "4 years" },
+      { name: "Postman", logo: "/images/tech/postman.png?height=80&width=80", experience: "4 years" },
+      { name: "SQLite", logo: "/images/tech/sqlite.png?height=80&width=80", experience: "3 years" },
+      { name: "Hive", logo: "/images/tech/hive.png?height=80&width=80", experience: "3 years" },
     ],
   },
 ]
