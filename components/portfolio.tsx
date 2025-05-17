@@ -33,16 +33,22 @@ const portfolioProjects = [
   },
   {
     id: 2,
-    title: "E-commerce Mobile App",
+    title: "DentaManager App",
     description:
-      "A feature-rich shopping application with personalized recommendations and seamless checkout experience.",
-    coverImage: "/placeholder.svg?height=600&width=400",
-    category: "E-commerce",
+      "A full-featured dental clinic management system covering patients, appointments, finance, and lab tasks tailored for medical professionals",
+    coverImage: "/images/denta-manage/denta-manage-mockup.png?height=600&width=400",
+    category: "Dental",
     slides: [
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
+      "/images/denta-manage/d6.jpg?height=800&width=400",
+      "/images/denta-manage/d3.jpg?height=800&width=400",
+      "/images/denta-manage/d7.jpg?height=800&width=400",
+      "/images/denta-manage/d8.jpg?height=800&width=400",
+      "/images/denta-manage/d2.jpg?height=800&width=400",
+      "/images/denta-manage/d5.jpg?height=800&width=400",
+      "/images/denta-manage/d1.jpg?height=800&width=400",
+      "/images/denta-manage/d4.jpg?height=800&width=400",
+      "/images/denta-manage/d9.jpg?height=800&width=400",
+
     ],
   },
   {
