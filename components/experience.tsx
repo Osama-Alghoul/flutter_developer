@@ -1,10 +1,10 @@
 "use client"
 
-import { useState } from "react"
 import { Badge } from "@/components/ui/badge"
 import { Card } from "@/components/ui/card"
-import { CalendarIcon, MapPinIcon, ChevronDown, ChevronUp } from "lucide-react"
 import { motion } from "framer-motion"
+import { CalendarIcon, ChevronDown, ChevronUp, MapPinIcon } from "lucide-react"
+import { useState } from "react"
 
 // Experience data
 const experiences = [
@@ -15,31 +15,42 @@ const experiences = [
     location: "Palestine",
     period: "March 2025 – Present",
     type: "Full-time",
+    description: [
+      "Played a pivotal role in developing cutting-edge mobile applications, contributing to the enhancement of logistics, healthcare, and retail solutions.",
+    ],
     projects: [
       {
         name: "Zajil App",
         description:
-          "Developed a mobile solution for managing drivers, trips, routes, expenses, and delivery workflows.",
-        technologies: ["Flutter", "Dart", "Firebase", "Google Maps API"],
+          "A mobile solution designed to manage logistics operations, including drivers, trips, routes, expenses, and delivery workflows.",
+        details: [
+          "Trip and route management for logistics teams",
+          "Driver assignment and tracking",
+          "Delivery workflow automation",
+          "Real-time location integration using Google Maps",
+        ],
+        technologies: ["Flutter", "Dart", "Restful APIs", "Google Maps API", "BLoC"],
       },
       {
         name: "DentaManager App",
         description:
-          "Built a comprehensive dental clinic management system handling patients, appointments, finances, and lab operations.",
+          "A full-featured dental clinic management system covering patients, appointments, finance, and lab tasks tailored for medical professionals.",
         details: [
-          "Multi-screen navigation and state management",
-          "Backend API integration",
-          "Optimized user experience for medical professionals",
+          "Multi-screen navigation with role-based flows",
+          "Appointment scheduling and patient record management",
+          "Finance and lab integration",
+          "Smooth UX optimized for healthcare workers",
         ],
         technologies: ["Flutter", "Dart", "RESTful APIs", "BLoC"],
       },
       {
-        name: "Market Management App",
+        name: "Basta App",
         description:
-          "Designed and developed an app to manage market inventory, including tracking income, outcome, and transactions.",
+          "An inventory and transaction management app crafted for small vendors to track income, outcome, and product movement.",
         details: [
-          "Integrated local storage solutions for offline-first functionality",
-          "Built responsive UI tailored for small business vendors with real-time performance tracking",
+          "Offline-first design with local storage",
+          "Responsive UI for small screens",
+          "Real-time analytics for transactions and inventory flow",
         ],
         technologies: ["Flutter", "Dart", "SQLite", "Provider"],
       },
@@ -52,12 +63,32 @@ const experiences = [
     location: "Remote",
     period: "2023 – Present",
     type: "Self-employed",
-    description: [
-      "Delivered multiple custom Flutter applications for clients on freelance platforms such as Upwork and Freelancer.",
-      "Projects varied in scope including e-commerce, educational platforms, business management systems, and more.",
-      "Involved in the full development lifecycle from requirement gathering to deployment and maintenance.",
+    description: ["Built solutions across various domains, including e-commerce, education, logistics, and business management — resulting in up to 40% process automation for some clients."],
+    projects: [
+      {
+        name: "TaskManager Pro",
+        description: "A task management app designed to help users manage their tasks efficiently.",
+        details: [
+          "Task management with filters and sorting",
+          "Task reminders and notifications",
+          "Task assignment and tracking",
+          "Task analytics and insights",
+        ],
+        technologies: ["Flutter", "Dart", "Firebase", "RESTful APIs", "SQLite"],
+      },
+      {
+        name: "HealPal App",
+        description:
+          "A health appointment management app designed to help patients and doctors manage their appointments efficiently.",
+        details: [
+          "Appointment scheduling and patient record management",
+          "Doctor profile management and scheduling",
+          "Patient reminders and notifications",
+          "Appointment analytics and insights",
+        ],
+        technologies: ["Flutter", "Dart", "Firebase", "RESTful APIs", "SQLite"],
+      },
     ],
-    technologies: ["Flutter", "Dart", "Firebase", "RESTful APIs", "SQLite"],
   },
   {
     id: 3,
@@ -69,16 +100,31 @@ const experiences = [
     projects: [
       {
         name: "Sallah App",
-        description: "Developed an e-commerce mobile app for fruit & food products using Flutter and Laravel API.",
+        description:
+          "A cross-platform e-commerce application for ordering fresh fruits and food products, providing a seamless and fast shopping experience.",
+        details: [
+          "Integrated dynamic product listings with real-time inventory via Laravel API",
+          "Secure authentication and streamlined checkout process",
+          "Optimized for responsive performance across devices",
+          "Designed intuitive UI tailored for fast browsing and ordering"
+        ],
         technologies: ["Flutter", "Dart", "Laravel API"],
       },
       {
         name: "Fitness App",
         description:
-          "Designed and built a Fitness App with a focus on high-quality UI/UX for health tracking and workout plans.",
+          "A modern fitness and health tracking app featuring personalized workout plans and progress monitoring, built with a focus on clean UI/UX.",
+        details: [
+          "Custom workout plan builder with goal tracking capabilities",
+          "User authentication and cloud data storage using Firebase",
+          "Interactive health dashboards and workout history logging",
+          "Designed high-quality, responsive UI for optimal user engagement"
+        ],
         technologies: ["Flutter", "Dart", "Firebase"],
       },
     ],
+
+
     description: ["Collaborated with a backend team to integrate and test RESTful APIs efficiently."],
   },
 ]
@@ -228,3 +274,5 @@ export default function Experience() {
     </section>
   )
 }
+
+
