@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Github, Linkedin, Mail, Twitter } from "lucide-react"
+import SoicalLinks from "./soical-links"
 
 export default function Footer() {
   return (
@@ -12,27 +13,7 @@ export default function Footer() {
               I'm currently available for freelance work and full-time positions. If you have a project that needs some
               creative touch, I'd love to hear about it.
             </p>
-            <div className="flex gap-4">
-              <Link
-                href="mailto:contact@example.com"
-                className="bg-gray-800 hover:bg-purple-900 p-3 rounded-full transition-colors"
-              >
-                <Mail className="h-5 w-5" />
-                <span className="sr-only">Email</span>
-              </Link>
-              <Link href="#" className="bg-gray-800 hover:bg-purple-900 p-3 rounded-full transition-colors">
-                <Github className="h-5 w-5" />
-                <span className="sr-only">GitHub</span>
-              </Link>
-              <Link href="#" className="bg-gray-800 hover:bg-purple-900 p-3 rounded-full transition-colors">
-                <Linkedin className="h-5 w-5" />
-                <span className="sr-only">LinkedIn</span>
-              </Link>
-              <Link href="#" className="bg-gray-800 hover:bg-purple-900 p-3 rounded-full transition-colors">
-                <Twitter className="h-5 w-5" />
-                <span className="sr-only">Twitter</span>
-              </Link>
-            </div>
+            <SoicalLinks />
           </div>
 
           <div className="grid grid-cols-2 gap-8">

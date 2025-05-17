@@ -5,9 +5,8 @@ import "./globals.css"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata = {
-  title: "Mobile Developer Portfolio",
-  description: "A showcase of mobile development projects and skills",
-    generator: 'v0.dev'
+  title: "Abdullah Abo-sido",
+  description: "A showcase of my mobile development projects and skills",
 }
 
 export default function RootLayout({
