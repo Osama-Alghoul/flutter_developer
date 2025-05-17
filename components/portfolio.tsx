@@ -1,26 +1,34 @@
 "use client"
 
-import { useState } from "react"
-import Image from "next/image"
+import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog"
-import { Button } from "@/components/ui/button"
 import { ChevronLeft, ChevronRight, X } from "lucide-react"
+import Image from "next/image"
+import { useState } from "react"
 
 // Sample portfolio data
 const portfolioProjects = [
   {
     id: 1,
-    title: "Fitness Tracker App",
+    title: "Zajil App",
     description:
-      "A comprehensive fitness tracking application with workout plans, nutrition tracking, and progress analytics.",
-    coverImage: "/placeholder.svg?height=600&width=400",
-    category: "Health & Fitness",
+      "A mobile solution designed to manage logistics operations, including drivers, trips, routes, expenses, and delivery workflows.",
+    coverImage: "/zajil-mouckup.png?height=600&width=400",
+    category: "Logistics",
     slides: [
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
+      "/zajil/Splash Screen.png?height=800&width=400",
+      "/zajil/Home.png?height=800&width=400",
+      "/zajil/Top 10 Drivers.png?height=800&width=400",
+      "/zajil/Daily report.jpg?height=800&width=400",
+      "/zajil/My Reports.png?height=800&width=400",
+      "/zajil/s.png?height=800&width=400",
+      "/zajil/Order history.png?height=800&width=400",
+      "/zajil/Notifications.png?height=800&width=400",
+      "/zajil/Profile.png?height=800&width=400&background=white",
+      "/zajil/Report a problem.png?height=800&width=400",
+      "/zajil/Company discounts.png?height=800&width=400",
+      "/zajil/language.png?height=800&width=400&background=white",
     ],
   },
   {
