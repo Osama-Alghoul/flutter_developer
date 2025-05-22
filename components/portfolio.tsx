@@ -51,58 +51,6 @@ const portfolioProjects = [
 
     ],
   },
-  {
-    id: 3,
-    title: "Social Media Platform",
-    description: "A next-generation social platform focused on privacy and meaningful connections.",
-    coverImage: "/placeholder.svg?height=600&width=400",
-    category: "Social",
-    slides: [
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-    ],
-  },
-  {
-    id: 4,
-    title: "Travel Companion App",
-    description: "An all-in-one travel application with itinerary planning, booking, and local recommendations.",
-    coverImage: "/images/travel.png?height=600&width=400",
-    category: "Travel",
-    slides: [
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-    ],
-  },
-  {
-    id: 5,
-    title: "Finance Management Tool",
-    description: "A personal finance application with budgeting tools, expense tracking, and investment insights.",
-    coverImage: "/images/finnce.png?height=600&width=400",
-    category: "Finance",
-    slides: [
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-    ],
-  },
-  {
-    id: 6,
-    title: "Food Delivery Service",
-    description: "A streamlined food ordering and delivery application with real-time tracking and ratings.",
-    coverImage: "/images/food.jpg?height=600&width=400",
-    category: "Food & Beverage",
-    slides: [
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-    ],
-  },
 ]
 
 export default function Portfolio() {

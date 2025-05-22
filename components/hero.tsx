@@ -33,7 +33,7 @@ export default function Hero() {
               </a>
               <Button
                 variant="outline"
-                className="border-gray-700 text-white hover:text-white hover:bg-gray-800"
+                className="border-gray-700 text-black hover:text-white hover:bg-gray-800"
               >
                 Download Resume
               </Button>
