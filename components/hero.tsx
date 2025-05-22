@@ -1,51 +1,12 @@
-"use client";
+'use client'
 
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import { useEffect, useState } from "react";
 import AnimatedBG from "./animatedBG";
 import AnimatedLogos from "./animatedLogos";
 import SoicalLinks from "./soical-links";
 
 export default function Hero() {
-  const phrases = [
-    "Abdullah Abo-Sido",
-    "Flutter Developer",
-    "Cross Platform Mobile Expert",
-    "Lover of Clean Code",
-  ];
-
-  const [text, setText] = useState("");
-  const [phraseIndex, setPhraseIndex] = useState(0);
-  const [charIndex, setCharIndex] = useState(0);
-  const [isDeleting, setIsDeleting] = useState(false);
-  const [pause, setPause] = useState(false);
-
-  useEffect(() => {
-    if (pause) return;
-
-    const currentPhrase = phrases[phraseIndex];
-    const typingSpeed = isDeleting ? 100 : 150;
-
-    const timeout = setTimeout(() => {
-      if (!isDeleting && charIndex < currentPhrase.length) {
-        setText(currentPhrase.substring(0, charIndex + 1));
-        setCharIndex((prev) => prev + 1);
-      } else if (isDeleting && charIndex > 0) {
-        setText(currentPhrase.substring(0, charIndex - 1));
-        setCharIndex((prev) => prev - 1);
-      } else if (!isDeleting && charIndex === currentPhrase.length) {
-        setPause(true);
-        setTimeout(() => setIsDeleting(true), 1500); // pause before deleting
-        setTimeout(() => setPause(false), 1500);
-      } else if (isDeleting && charIndex === 0) {
-        setIsDeleting(false);
-        setPhraseIndex((prev) => (prev + 1) % phrases.length);
-      }
-    }, typingSpeed);
-
-    return () => clearTimeout(timeout);
-  }, [charIndex, isDeleting, phraseIndex, pause]);
 
   return (
     <section id="about" className="relative py-20 md:py-32 overflow-hidden">
@@ -56,7 +17,7 @@ export default function Hero() {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white">
               Hello, I'm <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-700 to-purple-300 px-1">
-                {text}
+                Abdullah Abo-Sido
               </span>
             </h1>
             <p className="text-lg text-gray-300 max-w-md">
