@@ -1,35 +1,62 @@
 "use client"
 
-import { useState } from "react"
-import Image from "next/image"
+import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog"
-import { Button } from "@/components/ui/button"
 import { ChevronLeft, ChevronRight, X } from "lucide-react"
+import Image from "next/image"
+import { useState } from "react"
 
 // Sample portfolio data
 const portfolioProjects = [
   {
     id: 1,
-    title: "Fitness Tracker App",
+    title: "Zajil App",
     description:
-      "A comprehensive fitness tracking application with workout plans, nutrition tracking, and progress analytics.",
-    coverImage: "/images/fitness.png?height=600&width=400",
-    category: "Health & Fitness",
+      "A mobile solution designed to manage logistics operations, including drivers, trips, routes, expenses, and delivery workflows.",
+    coverImage: "/zajil-mouckup.png?height=1080&width=1080",
+    category: "Logistics",
     slides: [
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
-      "/placeholder.svg?height=800&width=400",
+      "/zajil/Splash Screen.jpg?height=800&width=400",
+      "/zajil/Home.png?height=800&width=400",
+      "/zajil/Top 10 Drivers.png?height=800&width=400",
+      "/zajil/Daily report.jpg?height=800&width=400",
+      "/zajil/My Reports.jpg?height=800&width=400",
+      "/zajil/s.jpg?height=800&width=400",
+      "/zajil/Order history.png?height=800&width=400",
+      "/zajil/Notifications.jpg?height=800&width=400",
+      "/zajil/Profile.jpg?height=800&width=400&background=white",
+      "/zajil/Report a problem.png?height=800&width=400",
+      "/zajil/Company discounts.png?height=800&width=400",
+      "/zajil/language.png?height=800&width=400&background=white",
     ],
   },
   {
     id: 2,
-    title: "E-commerce Mobile App",
+    title: "DentaManager App",
     description:
-      "A feature-rich shopping application with personalized recommendations and seamless checkout experience.",
-    coverImage: "/images/ecommerc.png?height=600&width=400",
-    category: "E-commerce",
+      "A full-featured dental clinic management system covering patients, appointments, finance, and lab tasks tailored for medical professionals",
+    coverImage: "/images/denta-manage/denta-manage-mockup.png?height=600&width=400",
+    category: "Dental",
+    slides: [
+      "/images/denta-manage/d6.jpg?height=800&width=400",
+      "/images/denta-manage/d3.jpg?height=800&width=400",
+      "/images/denta-manage/d7.jpg?height=800&width=400",
+      "/images/denta-manage/d8.jpg?height=800&width=400",
+      "/images/denta-manage/d2.jpg?height=800&width=400",
+      "/images/denta-manage/d5.jpg?height=800&width=400",
+      "/images/denta-manage/d1.jpg?height=800&width=400",
+      "/images/denta-manage/d4.jpg?height=800&width=400",
+      "/images/denta-manage/d9.jpg?height=800&width=400",
+
+    ],
+  },
+  {
+    id: 3,
+    title: "Social Media Platform",
+    description: "A next-generation social platform focused on privacy and meaningful connections.",
+    coverImage: "/placeholder.svg?height=600&width=400",
+    category: "Social",
     slides: [
       "/placeholder.svg?height=800&width=400",
       "/placeholder.svg?height=800&width=400",
